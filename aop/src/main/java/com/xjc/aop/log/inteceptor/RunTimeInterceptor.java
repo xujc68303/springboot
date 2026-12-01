@@ -1,7 +1,7 @@
 package com.xjc.aop.log.inteceptor;
 
 import com.alibaba.fastjson.JSON;
-import com.sun.istack.internal.NotNull;
+import org.jetbrains.annotations.NotNull;
 import com.xjc.aop.log.config.annotation.RunTime;
 import lombok.extern.slf4j.Slf4j;
 import org.aspectj.lang.JoinPoint;

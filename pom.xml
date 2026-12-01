@@ -21,7 +21,7 @@
     <parent>
         <groupId>org.springframework.boot</groupId>
         <artifactId>spring-boot-starter-parent</artifactId>
-        <version>2.3.12.RELEASE</version>
+        <version>2.7.18</version>
         <relativePath/>
     </parent>
 
@@ -34,7 +34,7 @@
     <properties>
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
         <project.reporting.outputEncoding>UTF-8</project.reporting.outputEncoding>
-        <java.version>1.8</java.version>
+        <java.version>21</java.version>
         <junit.version>4.13.2</junit.version>
         <jjwt.version>0.9.1</jjwt.version>
         <sharding-sphere.version>4.1.1</sharding-sphere.version>
@@ -46,7 +46,7 @@
         <guava.version>31.1-jre</guava.version>
         <guave.code.version>2.10</guave.code.version>
         <fastjson.version>2.0.16</fastjson.version>
-        <lombok.version>1.18.24</lombok.version>
+        <lombok.version>1.18.34</lombok.version>
         <mysql.version>8.0.29</mysql.version>
         <mybatis.version>2.2.2</mybatis.version>
         <druid.version>1.2.11</druid.version>
@@ -58,7 +58,7 @@
         <mapstruct.version>1.5.1.Final</mapstruct.version>
         <quartz-jabb-core.version>1.0.125</quartz-jabb-core.version>
         <mybatis-generator.version>1.4.1</mybatis-generator.version>
-        <spring-boot.version>2.3.12.RELEASE</spring-boot.version>
+        <spring-boot.version>2.7.18</spring-boot.version>
     </properties>
 
     <dependencies>
@@ -293,7 +293,6 @@
             <plugin>
                 <groupId>org.springframework.boot</groupId>
                 <artifactId>spring-boot-maven-plugin</artifactId>
-                <version>2.2.5.RELEASE</version>
             </plugin>
             <plugin>
                 <groupId>org.mybatis.generator</groupId>

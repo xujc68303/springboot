@@ -81,8 +81,8 @@ public class RedisServiceImpl implements RedisService {
     public Set<String> scanKey(String pattern, Integer count) {
         Set<String> keysTmp = new LinkedHashSet<>();
         stringRedisTemplate.execute((RedisCallback<Set<String>>) con -> {
-            Cursor<byte[]> cursor = con.scan(new ScanOptions
-                    .ScanOptionsBuilder()
+            Cursor<byte[]> cursor = con.scan(ScanOptions
+                    .scanOptions()
                     .match("*" + pattern + "*")
                     .count(count)
                     .build());
